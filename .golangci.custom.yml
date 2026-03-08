@@ -1,0 +1,10 @@
+linters:
+  disable-all: true
+  enable:
+    - loglinter
+
+linters-settings:
+  custom:
+    loglinter:
+      type: "module"
+      description: "checks log messages for style and security issues"

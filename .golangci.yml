@@ -1,0 +1,11 @@
+linters:
+  disable-all: true
+  enable:
+    - govet
+    - staticcheck
+    - errcheck
+    - gosimple
+    - unused
+
+run:
+  timeout: 5m
